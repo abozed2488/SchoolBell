@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>بدء التحميل</title>
+
+<script>
+  // إرسال ضغطة التحميل إلى Zapier
+  fetch("https://hooks.zapier.com/hooks/catch/25920603/uwi4phl/", { method: "POST", mode: "no-cors" });
+
+  // التحويل التلقائي إلى Google Drive
+  setTimeout(() => {
+    window.location.href = "PUT_GOOGLE_DRIVE_LINK_HERE";
+  }, 1000);
+</script>
+</head>
+
+<body style="text-align:center;font-family:Tahoma;margin-top:100px">
+  <h2>⏳ جاري بدء التحميل...</h2>
+  <p>إذا لم يبدأ التحميل <a href="https://drive.google.com/file/d/1OnSk3sZN6RvquhvYF_iF_o3N_Uq5T8nT/view?usp=sharing">اضغط هنا</a></p>
+</body>
+</html>
